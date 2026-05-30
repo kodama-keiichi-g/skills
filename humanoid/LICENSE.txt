@@ -1,0 +1,9 @@
+Proprietary development license.
+
+Copyright remains with the project owner.
+
+This skill may be used, studied, and modified inside this project unless the owner grants broader permission in writing. Redistribution and commercial use are not granted by default.
+
+This skill is not a medical, psychological, diagnostic, or therapeutic tool. It structures emotional inference and response planning for AI agents, but it does not determine a person's actual inner state and must not be used as a substitute for qualified professional judgment.
+
+No warranty is provided. Users are responsible for safe, lawful, and ethical use.
